@@ -1,1 +1,1 @@
-[SOA == Microservices](https://dzone.com/articles/microservices-vs-soa-2)
+[SOA <--> Microservices](https://dzone.com/articles/microservices-vs-soa-2)
