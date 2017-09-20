@@ -8,3 +8,4 @@
   * Configurable
   * Traceable
   * Loggeable
+* JIRA Integration Framework
