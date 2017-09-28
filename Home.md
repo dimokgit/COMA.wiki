@@ -1,6 +1,7 @@
 * Common Library
   * Open File
   * Composability
+    * [Counter](https://github.com/dimokgit/Git/blob/master/Framework/CommonExtensions/CommonExtensions.Helpers/Enumerable.cs)
     * [Task Monad](https://github.com/dimokgit/Git/blob/master/Framework/CommonExtensions/CommonExtensions.Helpers/TaskMonad.cs)
     * [Passager](https://github.com/dimokgit/Passager)
 * Foundation Library
